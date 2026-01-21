@@ -1,0 +1,7 @@
+Implementa una aplicacion capaz de gestionar y llevar a cabo el
+intercambio de informacion entre nodos distribuidas en Java. La informacion podria ser
+peliculas, imagenes, ficheros de texto,... elige el tipo de aplicaci´on que quieras cuando implementes la practica. 
+Se trata de un hibrido entre arquitectura cliente-servidor y peer-to-peer en la que el intercambio
+de informacion se realiza directamente entre los propios clientes, y el servidor unicamente
+actua proporcionando datos sobre que informacion hay disponible en el sistema y quienes
+son los nodos propietarios de la informacion.
